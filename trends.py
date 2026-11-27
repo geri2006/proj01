@@ -59,9 +59,9 @@ def extract_words(text):
     words = []
     current_word = ""
     
-    for char in text:
-        if char in ascii_letters:
-            current_word += char
+    for i in text:
+        if i in ascii_letters:
+            current_word += i
         else:
             if current_word != "":
                 words.append(current_word)
