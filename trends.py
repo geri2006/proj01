@@ -287,7 +287,8 @@ def group_tweets_by_state(tweets):
         closest_state = find_closest_state(tweet, state_centers)
         if closest_state not in tweets_by_state:
             tweets_by_state[closest_state] = []
-        tweets_by_state[closest_state].append(tweet)
+        else:
+            tweets_by_state[closest_state].append(tweet)
     return tweets_by_state
 
 
